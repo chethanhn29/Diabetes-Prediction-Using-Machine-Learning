@@ -1,3 +1,5 @@
+
+
 # Diabetes Prediction Using Machine Learning
  Data Science Capstone Project To Build a model to accurately predict whether the patients in the dataset have diabetes or not? Using Python and Tableau 10
 
@@ -77,7 +79,7 @@ Outcome	Class variable (either 0 or 1). 268 of 768 values are 1, and the others 
 
 ### Week 5 : Data Reporting:
 
-2. Create a dashboard in tableau by choosing appropriate chart types and metrics useful for the business. The dashboard must entail the following:
+1. Create a dashboard in tableau by choosing appropriate chart types and metrics useful for the business. The dashboard must entail the following:
 
 a. Pie chart to describe the diabetic or non-diabetic population
 ![Screenshot (41)](https://user-images.githubusercontent.com/110838853/192419433-19dc3614-bd57-4fdd-877d-c8cf801265a9.png)
@@ -97,5 +99,3 @@ e. Create bins of these age values: 20-25, 25-30, 30-35, etc. Analyze different 
 
 
 ![Screenshot (43)](https://user-images.githubusercontent.com/110838853/192419382-d4f17f48-b84f-4d78-a547-fcdd7652576d.png)
-
-
